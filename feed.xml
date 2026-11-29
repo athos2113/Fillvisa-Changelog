@@ -3,12 +3,64 @@
     <title>Fillvisa Changelog</title>
     <link href="https://changelog.fillvisa.com/feed.xml" rel="self" />
     <link href="https://changelog.fillvisa.com" />
-    <updated>2026-11-19T15:32:13+05:30</updated>
+    <updated>2026-11-29T11:32:00+05:30</updated>
     <author>
         <name>Junaid Khan</name>
     </author>
     <id>https://changelog.fillvisa.com</id>
 
+    <entry>
+        <title>Fillvisa OS v2.0.0</title>
+        <author>
+            <name>Junaid Khan</name>
+        </author>
+        <link href="https://changelog.fillvisa.com/fillvisa-os-v200/"/>
+        <id>https://changelog.fillvisa.com/fillvisa-os-v200/</id>
+            <category term="Releases"/>
+
+        <updated>2026-11-29T11:31:35+05:30</updated>
+            <summary type="html">
+                <![CDATA[
+                    Fillvisa OS is moving from v1.x to v2.0.0 - a major milestone for the project and the people using it. With 1,000+ applicants now using Fillvisa, this release brings English and Spanish across the immigration form preparation experience, from finding the right form to reviewing&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>Fillvisa OS is moving from v1.x to <strong>v2.0.0 - </strong>a major milestone for the project and the people using it.</p>
+<p>With <strong>1,000+ applicants now using Fillvisa</strong>, this release brings English and Spanish across the immigration form preparation experience, from finding the right form to reviewing your completed PDF.</p>
+<h3>🌎 A multilingual experience</h3>
+<p><a href="https://github.com/athos2113/fillvisa-os/releases/tag/v1.8.0">v1.8.0 introduced Spanish support for forms</a>. Version 2.0.0 builds on that foundation with a shared multilingual structure across the site.</p>
+<ul>
+<li><strong>English and Spanish pages:</strong> Explore the homepage, form catalog, categories, form guidance, and preparation workflows in either language.</li>
+<li><strong>Consistent language switching:</strong> Navbar and footer menus take you to the equivalent English or Spanish page.</li>
+<li><strong>Keep your progress:</strong> Switch languages while retaining your saved answers in the same browser.</li>
+<li><strong>Localized feedback:</strong> Read validation messages, PDF generation status, and download feedback in your selected language.</li>
+<li><strong>Dedicated Spanish URLs:</strong> Spanish pages live under <code>/es/</code>, while existing English URLs stay the same.</li>
+</ul>
+<p>For supported USCIS forms, official PDF outputs remain in English. Changing the interface language does not translate your entered answers.</p>
+<h3>🛠️ A new foundation for the project</h3>
+<p>This release also changes how Fillvisa OS is maintained:</p>
+<ul>
+<li>Shared templates keep English and Spanish pages consistent.</li>
+<li>Organized language dictionaries make translations easier to maintain and extend.</li>
+<li>Eleventy generates static pages with localized metadata, canonical links, and multilingual discovery files.</li>
+<li>The published app remains browser-based and self-hostable, with no backend required for the open-source core.</li>
+</ul>
+<p>Developers editing page templates now use <code>npm ci</code> and <code>npm run build</code>. Generated releases remain ready to serve as a static website.</p>
+<h3>🎉 Why v2.0.0?</h3>
+<p>This is a major change to both the product experience and the project’s underlying structure. Multilingual support now reaches across the site, giving Fillvisa a stronger foundation for serving more communities.</p>
+<p>Reaching <strong>1,000+ applicants</strong> makes this milestone especially meaningful. Thank you to everyone who has used Fillvisa, reported a bug, shared feedback, or recommended it to someone navigating immigration paperwork.</p>
+<h3>🔗 Get started</h3>
+<ul>
+<li><a href="https://fillvisa.com/" rel="nofollow">Try Fillvisa in English</a></li>
+<li><a href="https://fillvisa.com/es/" rel="nofollow">Prueba Fillvisa en español</a></li>
+<li><a href="https://github.com/athos2113/fillvisa-os">Browse the source code</a></li>
+<li><a href="https://tally.so/r/q45je8" rel="nofollow">Report a bug or share feedback</a></li>
+</ul>
+<p><strong>Free, open source, and privacy-first. Your form answers stay in your browser.</strong></p>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>Fillvisa Forms Are Now Available in Spanish!</title>
         <author>
@@ -1004,28 +1056,6 @@
 </li>
 </ul>
 <p>USCIS periodically revises its forms and filing requirements, so applicants should always verify the current edition and instructions on USCIS before filing.</p>
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>Form I-539 is Live</title>
-        <author>
-            <name>Junaid Khan</name>
-        </author>
-        <link href="https://changelog.fillvisa.com/form-i-539-is-live/"/>
-        <id>https://changelog.fillvisa.com/form-i-539-is-live/</id>
-            <category term="Added"/>
-
-        <updated>2026-09-19T14:56:30+05:30</updated>
-            <summary type="html">
-                <![CDATA[
-                    Form I-539: Application to Extend/Change Nonimmigrant Status - now available on Fillvisa What's new Fill I-539 for free, right in your browser - no account, nothing ever leaves your device. What's next More EB-1 through EB-5 forms are on the way. Follow this changelog for updates&hellip;
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                <p class="mb-0 display-4"><a href="https://fillvisa.com/form/i-539/">Form I-539: Application to Extend/Change Nonimmigrant Status</a> - now available on Fillvisa</p>
-<p><strong>What's new</strong><br><br>Fill I-539 for free, right in your browser - no account, nothing ever leaves your device.<br><br><strong>What's next</strong><br><br>More EB-1 through EB-5 forms are on the way. Follow this changelog for updates as they ship.<br><br>Have a form you'd like to see next? Let us know - we're building this around what practitioners actually need.</p>
             ]]>
         </content>
     </entry>

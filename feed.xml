@@ -3,7 +3,7 @@
     <title>Fillvisa Changelog</title>
     <link href="https://changelog.fillvisa.com/feed.xml" rel="self" />
     <link href="https://changelog.fillvisa.com" />
-    <updated>2026-11-29T11:32:00+05:30</updated>
+    <updated>2026-11-29T11:48:17+05:30</updated>
     <author>
         <name>Junaid Khan</name>
     </author>
@@ -16,16 +16,19 @@
         </author>
         <link href="https://changelog.fillvisa.com/fillvisa-os-v200/"/>
         <id>https://changelog.fillvisa.com/fillvisa-os-v200/</id>
+        <media:content url="https://changelog.fillvisa.com/media/posts/55/Fillvisa-OS-2.0-Multilingual-Showcase.png" medium="image" />
             <category term="Releases"/>
 
         <updated>2026-11-29T11:31:35+05:30</updated>
             <summary type="html">
                 <![CDATA[
+                        <img src="https://changelog.fillvisa.com/media/posts/55/Fillvisa-OS-2.0-Multilingual-Showcase.png" alt="" />
                     Fillvisa OS is moving from v1.x to v2.0.0 - a major milestone for the project and the people using it. With 1,000+ applicants now using Fillvisa, this release brings English and Spanish across the immigration form preparation experience, from finding the right form to reviewing&hellip;
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
+                    <p><img src="https://changelog.fillvisa.com/media/posts/55/Fillvisa-OS-2.0-Multilingual-Showcase.png" class="type:primaryImage" alt="" /></p>
                 <p>Fillvisa OS is moving from v1.x to <strong>v2.0.0 - </strong>a major milestone for the project and the people using it.</p>
 <p>With <strong>1,000+ applicants now using Fillvisa</strong>, this release brings English and Spanish across the immigration form preparation experience, from finding the right form to reviewing your completed PDF.</p>
 <h3>🌎 A multilingual experience</h3>
